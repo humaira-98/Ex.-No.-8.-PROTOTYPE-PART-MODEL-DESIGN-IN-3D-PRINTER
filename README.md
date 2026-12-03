@@ -46,7 +46,7 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/44670af7-c49e-4d0a-8f7b-ccee6cf08501" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/0fdeb5d9-1779-4101-8570-fca23bfbc368" />
 
 ### Name: Humaira A
 ### Register Number: 26011420
